@@ -1,0 +1,128 @@
+[
+  {
+    "id": "1",
+    "name": "Abebe Kebede",
+    "grade": 2.1,
+    "course": "Computer Science"
+  },
+  {
+    "id": "2",
+    "name": "Almaz Tadesse",
+    "grade": 2.35,
+    "course": "Mathematics"
+  },
+  {
+    "id": "3",
+    "name": "Biruk Mekonnen",
+    "grade": 2.5,
+    "course": "Physics"
+  },
+  {
+    "id": "4",
+    "name": "Chaltu Degu",
+    "grade": 2.6,
+    "course": "Chemistry"
+  },
+  {
+    "id": "5",
+    "name": "Dawit Getachew",
+    "grade": 2.75,
+    "course": "Biology"
+  },
+  {
+    "id": "6",
+    "name": "Eden Fikru",
+    "grade": 2.8,
+    "course": "Engineering"
+  },
+  {
+    "id": "7",
+    "name": "Fikirte Alemu",
+    "grade": 2.9,
+    "course": "Law"
+  },
+  {
+    "id": "8",
+    "name": "Girma Tulu",
+    "grade": 3,
+    "course": "Medicine"
+  },
+  {
+    "id": "9",
+    "name": "Hana Asfaw",
+    "grade": 3.1,
+    "course": "Nursing"
+  },
+  {
+    "id": "10",
+    "name": "Ibrahim Mohammed",
+    "grade": 3.2,
+    "course": "Business"
+  },
+  {
+    "id": "11",
+    "name": "Jemal Yusuf",
+    "grade": 3.3,
+    "course": "Economics"
+  },
+  {
+    "id": "12",
+    "name": "Kalkidan Tesfaye",
+    "grade": 3.4,
+    "course": "Accounting"
+  },
+  {
+    "id": "13",
+    "name": "Lily Mulugeta",
+    "grade": 3.5,
+    "course": "Architecture"
+  },
+  {
+    "id": "14",
+    "name": "Mekdes Abate",
+    "grade": 3.6,
+    "course": "Pharmacy"
+  },
+  {
+    "id": "15",
+    "name": "Nebiyu Bekele",
+    "grade": 3.7,
+    "course": "Statistics"
+  },
+  {
+    "id": "16",
+    "name": "Rahel Tsegaye",
+    "grade": 3.8,
+    "course": "History"
+  },
+  {
+    "id": "17",
+    "name": "Samuel Worku",
+    "grade": 3.85,
+    "course": "Geography"
+  },
+  {
+    "id": "18",
+    "name": "Tigist Demissie",
+    "grade": 3.9,
+    "course": "Political Science"
+  },
+  {
+    "id": "19",
+    "name": "Wondimu Shiferaw",
+    "grade": 3.95,
+    "course": "Sociology"
+  },
+  {
+    "id": "20",
+    "name": "Kaleb Hailu",
+    "grade": 3.7,
+    "course": "Architecture"
+  },
+  {
+    "id": "21",
+    "name": "Yordanos Gebru",
+    "grade": 3.9,
+    "course": "Philosophy"
+  }
+]
