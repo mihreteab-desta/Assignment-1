@@ -1,0 +1,14 @@
+{
+  "name": "student-record-api",
+  "version": "1.0.0",
+  "description": "REST API for student records using Node.js core modules",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["api", "rest", "nodejs", "students"],
+  "author": "Your Name",
+  "license": "MIT",
+  "private": true
+}
